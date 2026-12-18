@@ -9,6 +9,25 @@
 <meta property="og:title" content="R3QBot | AI-Assisted Quantity Take-Off">
 <meta property="og:description" content="Construction drawings into traceable quantities. Human-reviewed AI assistance, deterministic QS calculation and an audit trail.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://r3plex-projects-solution.github.io/r3qbot-site/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:site_name" content="R3QBOT by R3PLEX Projects Solution">
+<meta property="og:url" content="https://r3plex-projects-solution.github.io/r3qbot-site/">
+<meta property="og:locale" content="en_MY">
+<meta property="og:image" content="https://r3plex-projects-solution.github.io/r3qbot-site/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="R3QBOT by R3PLEX Projects Solution: construction drawings into traceable quantities">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="R3QBOT | AI-Assisted Quantity Take-Off">
+<meta name="twitter:description" content="Construction drawings into traceable, reviewable and auditable quantities. Phase 1 MVP in development, with Quantity Surveyor review and approval.">
+<meta name="twitter:image" content="https://r3plex-projects-solution.github.io/r3qbot-site/assets/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"R3QBOT","applicationCategory":"BusinessApplication","description":"AI-assisted drawing intelligence and quantity take-off platform in MVP development, with Quantity Surveyor review and approval.","url":"https://r3plex-projects-solution.github.io/r3qbot-site/","publisher":{"@type":"Organization","name":"R3PLEX Projects Solution","url":"https://r3plex-projects-solution.github.io/r3plex-site/"}}
+</script>
+<script>document.documentElement.classList.add('js')</script>
 <style>
 @font-face{font-family:'Inter';font-style:normal;font-weight:400;src:url('assets/fonts/inter-latin.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'Inter';font-style:normal;font-weight:500;src:url('assets/fonts/inter-latin.woff2') format('woff2');font-display:swap}
@@ -45,7 +64,7 @@ button{font:inherit;color:inherit}
 
 /* Official logo — original file; transparent margins clipped by CSS only */
 .logo{--h:50px;display:block;position:relative;overflow:hidden;height:var(--h);width:calc(var(--h)*1125/723);flex:0 0 auto}
-.logo img{position:absolute;max-width:none;height:calc(var(--h)*1087/723);width:auto;left:calc(var(--h)*-161/723);top:calc(var(--h)*-136/723)}
+.logo img{display:block;width:100%;height:100%;object-fit:contain}
 
 
 /* Type */
@@ -291,7 +310,7 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;m
 .contact-card{position:relative;padding:26px;border-radius:18px;background:rgba(0,0,0,.35);border:1px solid var(--line);backdrop-filter:blur(6px)}
 .contact-card .lbl{font:600 .68rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin:18px 0 6px}
 .contact-card .lbl:first-child{margin-top:0}
-.contact-card a{color:var(--g);font-weight:600;text-decoration:none;word-break:break-all}
+.contact-card a{display:inline-block;padding:3px 0;color:var(--g);font-weight:600;text-decoration:none;word-break:break-all}
 .contact-card div{color:#d6ddd5}
 .interest{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .interest span{font-size:.76rem;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:#cfd6ce}
@@ -303,14 +322,14 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;m
 .f-brand .brand{margin-bottom:16px}
 .f-brand p{color:var(--muted);font-size:.9rem;max-width:340px;margin:0}
 .f-col h3{font:600 .74rem/1 var(--display);letter-spacing:.16em;text-transform:uppercase;margin:6px 0 18px}
-.f-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.f-col a{color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .2s}
+.f-col ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.f-col a{display:inline-flex;align-items:center;min-height:32px;color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .2s}
 .f-col a:hover{color:var(--g)}
 .f-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0 96px;border-top:1px solid var(--line);color:var(--muted-2);font-size:.8rem}
 
 /* Reveal */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 .wf>*,.ph>*,.cta>*,.card.wide>*,.ws-main>*{min-width:0}
 
@@ -335,7 +354,8 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;m
   .menu-btn{display:grid}
   .nav-cta.desktop{display:none}
   .nav-links{position:fixed;inset:80px 0 0 0;flex-direction:column;align-items:stretch;padding:18px 24px 40px;background:rgba(5,7,5,.98);backdrop-filter:blur(16px);overflow-y:auto;transform:translateX(100%);transition:transform .35s var(--ease)}
-  .nav-links.open{transform:none}
+  .nav-links:not(.open){visibility:hidden;transition:transform .35s var(--ease),visibility 0s .35s}
+  .nav-links.open{transform:none;visibility:visible}
   .nav-links a{width:100%;justify-content:space-between;padding:16px 6px;font-size:1.05rem;border-bottom:1px solid var(--line);border-radius:0}
   .nav-links a::after{display:none}
   .nav-links .mobile-cta a{justify-content:center;border:0;margin-top:18px;border-radius:12px;color:#061000}
@@ -375,7 +395,7 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;m
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
+  .js .reveal{opacity:1;transform:none}
   .ws{--tilt:0deg !important}
 }
 </style>
@@ -406,7 +426,7 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;m
 <header class="site-header">
   <div class="container nav">
     <a class="brand" href="#top" aria-label="R3QBot by R3PLEX Projects Solution — home">
-      <span class="logo"><img src="neon-r3plex-logo.png" alt="R3PLEX Projects Solution" width="1447" height="1087"></span>
+      <span class="logo"><img src="assets/img/r3plex-logo-96.webp" srcset="assets/img/r3plex-logo-96.webp 1x, assets/img/r3plex-logo-192.webp 2x" alt="R3PLEX Projects Solution" width="149" height="96"></span>
       <span class="sep" aria-hidden="true"></span>
       <span><span class="brand-name">R3<b>Q</b>Bot</span><span class="brand-sub">by R3PLEX Projects Solution</span></span>
     </a>
@@ -715,7 +735,7 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;m
   <div class="container f-grid">
     <div class="f-brand">
       <a class="brand" href="#top" aria-label="R3QBot — back to top">
-        <span class="logo"><img src="neon-r3plex-logo.png" alt="R3PLEX Projects Solution" width="1447" height="1087" loading="lazy"></span>
+        <span class="logo"><img src="assets/img/r3plex-logo-96.webp" srcset="assets/img/r3plex-logo-96.webp 1x, assets/img/r3plex-logo-192.webp 2x" alt="R3PLEX Projects Solution" width="149" height="96" loading="lazy"></span>
         <span class="sep" aria-hidden="true"></span>
         <span class="brand-name">R3<b>Q</b>Bot</span>
       </a>
