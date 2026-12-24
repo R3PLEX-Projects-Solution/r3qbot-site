@@ -32,9 +32,11 @@
   document.querySelectorAll('[data-story]').forEach(function (root) {
     var steps = root.querySelectorAll('[data-step]');
     if (!('IntersectionObserver' in window) || !steps.length) return;
+    /* Below 1000px the drawing is pinned over the top half, so the active line sits lower, where the text is readable. */
+    var pinned = matchMedia('(max-width: 999px) and (min-height: 560px)').matches;
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) { if (en.isIntersecting) { root.setAttribute('data-active', en.target.getAttribute('data-step')); steps.forEach(function (s) { s.classList.toggle('is-active', s === en.target); }); } });
-    }, { rootMargin: '-45% 0px -45% 0px' });
+    }, { rootMargin: pinned ? '-69% 0px -30% 0px' : '-45% 0px -45% 0px' });
     steps.forEach(function (s) { io.observe(s); });
     root.setAttribute('data-active', steps[0].getAttribute('data-step'));
   });

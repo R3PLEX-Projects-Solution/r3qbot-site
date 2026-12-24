@@ -89,7 +89,6 @@ section.band{padding:clamp(80px,10vw,136px) 0;border-top:1px solid var(--g3)}
 .story li i{font:500 .875rem var(--f-mono);font-style:normal;color:var(--eco-ink-2)}
 .story li b{display:block;font-size:1.5rem;font-weight:600;letter-spacing:-.02em;margin-top:4px}
 .story li p{margin-top:var(--s3);color:#2b3329;max-width:40ch}
-@media (max-width:999px){.story li{min-height:auto}.stage{position:relative!important;top:auto!important}}
 .stage{position:sticky;top:96px;background:var(--eco-paper);border:1px solid var(--eco-line-l);border-radius:var(--r-panel);padding:var(--s5)}
 .stage .cap{font:500 .8125rem var(--f-mono);color:var(--eco-ink-2);margin-bottom:var(--s3);display:flex;justify-content:space-between}
 .splan{width:100%;height:auto}
@@ -108,6 +107,17 @@ section.band{padding:clamp(80px,10vw,136px) 0;border-top:1px solid var(--g3)}
 .export th,.export td{border:1px solid var(--eco-line-l);padding:6px 8px;text-align:left}
 .export thead th{background:var(--eco-ink);color:#fff}
 [data-active="5"] .export{opacity:1;transform:none}
+/* Phones and tablets: the drawing stays pinned above the steps so each change is visible while reading. */
+@media (max-width:999px){
+  .story{display:flex;flex-direction:column;gap:var(--s5)}
+  .story li{min-height:auto}
+  .stage{order:-1;top:var(--bar-h);z-index:1;padding:var(--s3);border-radius:0 0 var(--r-card) var(--r-card);box-shadow:0 12px 20px -12px rgba(5,7,5,.18)}
+  .splan{max-height:36vh}
+  .js .export{position:absolute;left:var(--s3);right:var(--s3);bottom:var(--s3);width:calc(100% - 2*var(--s3));margin:0;background:var(--eco-white);font-size:.75rem}
+}
+/* Short screens (phones held sideways): no pinning, the drawing would fill the view. */
+@media (max-width:999px) and (max-height:559px){.stage{position:relative;top:auto}}
+.access .fine{margin-top:var(--s3);font-size:.875rem;color:var(--mute);max-width:56ch}.access .fine a{color:var(--fg)}
 .no-js-note{display:none}
 html:not(.js) .export{opacity:1;transform:none}
 .matrix{width:100%;margin-top:var(--s7);border-collapse:collapse;border:1px solid var(--eco-ink)}
@@ -115,6 +125,7 @@ html:not(.js) .export{opacity:1;transform:none}
 .matrix thead th{background:var(--eco-ink);color:#fff;border-color:var(--eco-ink);font-weight:600}
 .matrix td.y{color:var(--eco-green-ink);font-weight:600}.matrix td.n{color:var(--eco-ink-2)}
 .wrapx{overflow-x:auto}
+@media (max-width:599px){.matrix th,.matrix td{padding:10px 7px;font-size:.8125rem;line-height:1.4;overflow-wrap:break-word}}
 .light .road li{border-top-color:var(--eco-line-l)}.light .road li.now{border-top-color:var(--eco-green-ink)}.light .road i{color:var(--eco-ink-2)}.light .road .now i{color:var(--eco-green-ink)}.light .road p{color:#2b3329}
 
 .access .btn{justify-self:start}
